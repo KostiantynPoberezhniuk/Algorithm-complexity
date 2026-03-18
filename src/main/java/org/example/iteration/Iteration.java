@@ -1,0 +1,23 @@
+package org.example.iteration;
+
+public class Iteration {
+
+    public static long bubbleSort(int n) {
+
+        if (n <= 0) return 0;
+        if (n == 1) return 1;
+
+        int a = 0;
+        int b = 1;
+        int next = 0;
+
+        for (int i = 2; i <= n; i++) {
+            next = a + b;
+            a = b;
+            b = next;
+        }
+        return next;
+    }
+}
+
+
